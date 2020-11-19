@@ -3,7 +3,7 @@ The format will be in a tree-like structure, like so:
 * `/rootCommand`
     * `branch 1`
         * Functionality
-        * `[]optional argument]`
+        * `[optional argument]`
     * `branch 2`
     * Functionality
 
