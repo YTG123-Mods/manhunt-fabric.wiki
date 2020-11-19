@@ -1,1 +1,40 @@
-TODO: Manhunt API docs.
+This page will document the *Manhunt* API and the features it provides.
+
+### Features
+* Allows mods to hook into the compass updating process and modify it.
+
+## How to use
+### Compass Update Callback
+Start by registering a `CompassUpdateCallback` event in your mod initializer like so:
+```java
+@Override
+public void onInitialize() {
+    // ... your other code here
+    CompassUpdateCallback.EVENT.register((oldStack, newStack) -> {
+        // Code here
+    });
+}
+```
+Your IDE will probably scream at you at this stage, because you didn't return a value from the lambda. The `CompassUpdateCallback` interface requires you to return an `ItemStack`.
+
+For now, you can return `newStack`.
+
+Parameter explanation:
+* `oldStack`
+    * The oldest `ItemStack`. This is the original compass that was updated using the `updateCompass` method inside `ManhuntUtils`.
+    * If you return exactly this parameter, not a `copy()` of it, it will cancel the whole update process and ignore the update.
+* `newStack`
+    * This is the updated compass `ItemStack`, with all the necessary NBT data.
+    * If you return this parameter or a copy of it, the updated compass will remain and will not be modified. Note that it will still be updated by the Manhunt mod, and can be updated by other event listeners.
+
+Return:
+The `ItemStack` you return from the implementation is the updated compass.
+
+For example, if you use:
+```java
+CompassUpdateCallback.EVENT.register((oldStack, newStack) -> {
+    newStack.setCustomName("Hello, Events!");
+    return newStack;
+});
+```
+The updated compass will have a custom name of `Hello, Events!` if it's not modified by another listener. You can do all kinds of things with this callback, like adding enchantments based on the speedrunner location and more cool things.
