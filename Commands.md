@@ -7,7 +7,7 @@ The format will be in a tree-like structure, like so:
     * `branch 2`
     * Functionality
 
-`<arg>` is required, `[arg]` is optional, `arg` is a branch.
+`<arg>` is required, `[arg]` is optional, `arg` is a text literal.
 
 ## Manhunt Commands
 * `/clearManhuntCache`
