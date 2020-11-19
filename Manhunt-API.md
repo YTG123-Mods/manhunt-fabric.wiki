@@ -37,4 +37,4 @@ CompassUpdateCallback.EVENT.register((oldStack, newStack) -> {
     return newStack;
 });
 ```
-The updated compass will have a custom name of `Hello, Events!` if it's not modified by another listener. You can do all kinds of things with this callback, like adding enchantments based on the speedrunner location and more cool things.
+The updated compass will have a custom name of `Hello, Events!` if it's not modified by another listener. You can do all kinds of stuff with this callback, like adding enchantments based on the speedrunner location and more cool things.
