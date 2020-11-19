@@ -24,7 +24,7 @@ Parameter explanation:
     * The oldest `ItemStack`. This is the original compass that was updated using the `updateCompass` method inside `ManhuntUtils`.
     * If you return exactly this parameter, not a `copy()` of it, it will cancel the whole update process and ignore the update (even skips other listeners!).
 * `newStack`
-    * This is the updated compass `ItemStack`, with all the necessary NBT data.
+    * This is the updated compass `ItemStack` (updated by Manhunt or by another listener), with all the necessary NBT data.
     * If you return this parameter or a copy of it, the updated compass will remain and will not be modified. Note that it will still be updated by the Manhunt mod, and can be updated by other event listeners.
 
 Return:
