@@ -38,3 +38,9 @@ CompassUpdateCallback.EVENT.register((oldStack, newStack) -> {
 });
 ```
 The updated compass will have a custom name of `Hello, Events!` if it's not modified by another listener. You can do all kinds of stuff with this callback, like adding enchantments based on the speedrunner location and more cool things.
+
+Speaking of the speedrunner, you can get the speedrunner UUID using `ManhuntUtils`, which is also used by the mod internally. I plan to add an actual API that provides all this in the future, but for now you can do:
+```java
+ManhuntUtils.fromServer(yourMinecraftServerInstance, ManhuntUtils.speedrunner)
+```
+to get the speedrunner's `PlayerEntity`. Note that you will need to have the instance of `MinecraftServer` the mod is running on, which I will not provide.
