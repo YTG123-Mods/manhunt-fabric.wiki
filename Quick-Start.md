@@ -1,4 +1,4 @@
-This page will tell you how to set up Manhunt as quickly as possible.
+This page will tell you how to start a Manhunt run as quickly as possible.
 
 ## Requirements
 * At least two players
