@@ -2,6 +2,7 @@ This page will document the *Manhunt* API and the features it provides.
 
 ### Features
 * Allows mods to hook into the compass updating process and modify it.
+* Allows mods to cancel the speedrunner glowing.
 
 ## Requirements
 * I recommend to make your mod depend on `manhunt-api` in your `fabric.mod.json` like so:
