@@ -3,6 +3,18 @@ This page will document the *Manhunt* API and the features it provides.
 ### Features
 * Allows mods to hook into the compass updating process and modify it.
 
+## Requirements
+* I recommend to make your mod depend on `manhunt-api` in your `fabric.mod.json` like so:
+```json5
+{
+  // ...
+  "depends": {
+    // ...
+    "manhunt-api": "~1.0"
+  }
+}
+```
+
 ## How to use
 ### Compass Update Callback
 Start by registering a `CompassUpdateCallback` event in your mod initializer like so:
@@ -44,3 +56,6 @@ Speaking of the speedrunner, you can get the speedrunner UUID using `ManhuntUtil
 ManhuntUtils.fromServer(yourMinecraftServerInstance, ManhuntUtils.speedrunner)
 ```
 to get the speedrunner's `PlayerEntity`. Note that you will need to have the instance of `MinecraftServer` the mod is running on, which I will not provide.
+
+### Speedrunner Glow Callback
+Documentation coming soon.
