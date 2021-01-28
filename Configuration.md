@@ -4,6 +4,8 @@ This page explains all the configuration options in *Manhunt* and how to use the
     * Description
     * Default
 
+**Tip: If you want IDE suggestions when editing/creating a *Manhunt* configuration file, set the `$schema` field of the file to `https://raw.githubusercontent.com/YTG1234/schemas/main/schemas/manhunt/config.json`**
+
 ## Configuration Options
 
 * `compassBehaviour` - Compass Behaviour
